@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+
+}
+.maincontainer{
+    width: 100%;
+}
+.navacon1{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.nav2{
+    width: 100px;
+    padding: 15px;
+}
+.nav3{
+    width: 100px;
+    padding: 15px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.gridtemp{
+    width: 100%;
+}
+.grid1{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+img{
+    width: 100%;
+}
+
+.heading1 h1{
+    margin-left: 48%;
+    margin-top: 3%;
+
+}
+.heading1 img{
+    margin-top: 3%;
+    height:400px;
+    width:400px;
+    margin-left:38%;
+}
